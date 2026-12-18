@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy
+matplotlib
+yfinance
+statsmodels
+loguru
+# Solo para operar en MT5 (Windows): MetaTrader5, pandas_ta
